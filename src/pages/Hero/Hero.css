@@ -1,0 +1,74 @@
+:root {
+	--main-color: #16a34a;
+	--space-p-color:;
+	--text-color: #16a34a;
+	--text-color1: #4a5562;
+	--text: #1e2936;
+}
+.hero{
+	display: flex;
+	flex-direction: column;
+	width: 100%;
+	height: 100vh;
+	justify-content: center;
+	background-image: url("/banner1.jpg");
+	background-repeat: no-repeat;	
+	background-size: cover;
+	background-position: center;
+}
+.hero h1 {
+  font-size: 4rem;
+  font-family: sans-serif;
+  color: transparent; /* Makes the text fill transparent */
+  -webkit-text-stroke: 3px white; /* Creates white border around letters */
+  text-stroke: 2px white; 
+  text-align: center;
+  margin: 6rem 0 2rem 0 ;
+}
+p{
+	font-size: 2rem;
+	color: white;
+	text-align: center;
+	margin: 2rem 0 1rem 0 ;
+}
+.heroBtn{
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	gap: 1rem;
+	margin:6rem 0 0 0 ;
+
+}
+.dealsBtn{
+	width: 120px;
+	height: 50px;
+	font-size: 0.9rem;
+	padding: 0 2px 0 2px;
+	border-style: none;
+	border-radius: 8px;
+	text-align: center;
+	background: var(--main-color);
+	color: white;
+	font-weight: bold;
+
+}
+.shopBtn{
+	width: 120px;
+	height: 50px;
+	font-size: 0.9rem;
+	padding: 0 2px 0 2px;
+	border-style: none;
+	border-radius: 8px;
+	text-align: center;
+	background: white;
+	color: var(--text-color);
+	font-weight: bold;
+
+}
+.heroStart{
+	background:rgba(0, 0, 0, 0.6);
+	display: flex;
+	flex-direction: column;
+	width: 100%;
+	height: 100%;
+}
